@@ -1,5 +1,5 @@
 {
-  "name": "flightlog-blog",
+  "name": "flightBlog",
   "version": "1.0.0",
   "private": true,
   "description": "A standalone VitePress blog extracted from AI飞行猿 docs",

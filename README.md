@@ -1,4 +1,4 @@
-# flightlog-blog
+# flightBlog
 
 从 `AI飞行猿` 文档站中抽出的独立博客站点（VitePress），不包含 Python 代码。
 
